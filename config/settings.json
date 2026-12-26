@@ -1,0 +1,7 @@
+
+{
+    "app_name": "SentinelX",
+    "version": "0.1.0",
+    "environment": "development",
+    "debug": true
+}
